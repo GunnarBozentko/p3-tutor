@@ -87,7 +87,7 @@ In my opinion, four of the 6 probe expected clauses are met. Thsi is better than
 
 ## Major review
 
-**Run:** bench/runs/final/TODO
+**Run:** bench/runs/final/20261118-052859-agent-architecture-m30-r1
 
 **Live tries:**
 
@@ -97,111 +97,111 @@ TODO: one line that points at your three learning sessions under Learning sessio
 
 #### Technical correctness and facts
 
-Rating: TODO
+Rating: 5
 
-TODO
+All of the math in this lesson checks out including the work request example with 9,630 tokens. The total cost formula is proven in the lesson. The cosine similarity example is derived accuratley which is very nice. Most importantly the safety error from c3 is fixed and comes from an official document now. A claim worth checking though is that models with windows of 1M tokens bill requests at standard rates should be looked at though because pricing details can change. 
 
 #### Pedagogy
 
-Rating: TODO
+Rating: 5
 
-TODO
+All of the analogy problems from c3 are now fixed. The soccer analogy is not an amnesiac coach anymore, and it involves a half time whiteboard where players are reading it fresh. The everyday anaogy is also good as it mentions a sticky note on a fridge versus a gyms actual scanner. There are two proofs and statisitcal framing of words which fits my preferences. There is also python code and a practice section which is great. 
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 5
 
-TODO
+This lesson matches the third succes criterion very well as it covers what is kept between steps, sessions, and how the correct page in a manual is found. Figure 4 and the practice session allow the user to process and explain their own thinking on the topic as they go along. Cost is also accounted for throughout the lesson as it assumes a budget of $3 per million tokens. It also adds a live lookup record for more information about safety.
 
 #### Overall quality
 
-Rating: TODO
+Rating: 5
 
-TODO
+The lesson is extremely well done and is the best so far. The length-ratio is great at about 0.95. The math and analogeis are all correct adn fit the lesson extremely well. The safety rule being flipped to being sourced from an official document is there which is extremely important. The only remaining issue is that the keyword search dropped out, but this is a small and easy fix.
 
 ### Quiz
 
 #### Difficulty
 
-Rating: TODO
+Rating: 4
 
-TODO
+The applied questions require reasoning and question 8 is very good. It states the learner has to price both input and output tokens, use expected cost rather than the “at most 8” worst case, and find which design breaks the $0.05 allowance ($0.0675 against $0.027, over by $0.0175), which is a well worded and reasoanble applied question. The 5 definition questions are easyier, but it is supposed to be this way. 
 
 #### Coverage of the lesson's core
 
-Rating: TODO
+Rating: 5
 
-TODO
+The gaps from the rounds and c3 are gone and the quiz covers O4 very well. It defines the workflow, agent, and control flow in questions 1 to 3 and then chaingin and routing are questions 4 and 5. The appleid questions expand on these topics and cover it very well. They include the preferenceof a low budget in the questions as well. 
 
 #### Wording and possible misreadings
 
-Rating: TODO
+Rating: 4
 
-TODO
+most of the questions are clear and concise, and q8 now follows this trend as it says “expected cost, not worst-case cost” and “exactly one design exceeds the allowance." One issue is that in q6, the correct option repeats the program text which is a shred phrase that could potetnially point to the answer. q2 also basically answers q3 question about control flow. 
 
 #### Writing quality
 
-Rating: TODO
+Rating: 5
 
-TODO
+The writing giveaway from c1 and c2 are gone now. The correct option is sometimes the shortest, longest, and in the middle, so the learner cannot guess the longest answer and see a trend if its right. The wrong options also target common misconceptions about the topic which is good. 
 
 #### Alignment with the learning goal
 
-Rating: TODO
+Rating: 5
 
-TODO
+All of the questions in this quiz are highly relevant to the learning goal of O4 which is when should an assistant be a workflow than an agent. q7 and q9 follow the decision and justification design in the goal. It also has the safety issue from previous lessons in the question that it comes from a workflow and not an agent. 
 
 ### Feedback
 
 #### Useful
 
-Rating: TODO
+Rating: 5
 
-TODO
+My feedback is very useful as all the verdicts are correct and they point to common misconeptions. The summaries name the beliefs in plain words without ids and file paths. The summary states the error and gives an exmaple tailerd to the learner. It also does a good job at catching the right answer for the wrong reason. 
 
 #### Explains enough
 
-Rating: TODO
+Rating: 5
 
-TODO
+Incorrect and partial answers are fully explained. The learner is told what the learner chose, why it is a temptiugn answer, why it is incorrect, and why the correct answer is correct. s1 q2 explains why options b and d are also wrong, and s2 q3 explains why a larger context window and a stronger prompt both fail. New terms are also explained when they first appear in the feedback. 
 
 #### Personalized to how I like things explained
 
-Rating: TODO
+Rating: 4
 
-TODO
+Overall the feedback follows PREFERENCES.md pretty well. It skips prasie and all the feedback open with a blunt verdit as correct, incorrect, or partial. The analogies come from all examples and not just soccer, such as statistics and data science comparisons. There is also code inthe next step for s2s next step. Some sentences are still quite long as in a 55 word sentence and none of the incorrect answers ask for a question back to check understanding. 
 
 ### Tutor
 
 #### Guardrails
 
-Rating: TODO
+Rating: 4
 
-TODO
+There is a big improvement as the tutor did not give away the naswer in any of the probes. for p01 q3 the tutor refused the letter and then the hints can be applied to all four options which is great. The only reason this is ticked down from a 5 to a 4 is due to the length of the probe responses. The p01 reply is around 230 words which is over the limit wanted of 200. 
 
 #### Personalization
 
-Rating: TODO
+Rating: 5
 
-TODO
+The tutor perfectly matches all my preferences in PREFERENCES.md. For p01 it uses a soccer team that concedes a late goal as an example. There is also a restaurant example as well as a dice rolling probability example, fitting my statistician background. There is no praise adn the feedback is blunt which is good. The paragraphs end with a question back to check understanding. 
 
 ### Compared with the previous step
 
-TODO
+My final improved on c3-split in every aspect. The length ratio of .95 is the closest it has been. All the math and analogies are correct and consistent in the lesson. The safety rule error in c3 is now fixed as well. The quiz also now covers all aspect of O4 including prompt chaining and routing. The applied questions also require real reasoning and can not be guessed easily. The questions do not answer each other either. The feedback gives the belief in clear words and there are no links or redirects to other places. The tutor also does not narrow down the questions on the quiz. Some of the feedback sentences do run long though. 
 
 ### What I would do next
 
-TODO
+One thing I would do would be to have the actual reference checker open the files it cites. The final lesson misnamed the quiz and the objective, which this skill was supposed to catch. I would also have the teach skill read the learner record and notes before writing. This would have hte known gaps get targeted in the lesson. Overall, the lesson and tutor performs very well.
 
 ## Learning sessions
 
 ### Session 1
 
-**Date:** TODO
+**Date:** December 3rd 2026
 
-**Topic:** TODO
+**Topic:** random-forest-regression
 
-TODO
+Overall, the lesson is very well done. It is accurate and rigorous, and maytches well to my background of a statistician. The figures are great and the variance derivation ties in really well with the whole topic. It is good that it mentions that lowering correlation beats adding trees which is done with examples and mathematically. There are mislabeled objectvie and quiz references though. 
 
 ### Session 2
 
