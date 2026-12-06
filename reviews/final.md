@@ -221,10 +221,23 @@ TODO
 
 ## Test topics
 
-### TODO: your first test topic's id
+### random-forest-regression
 
-TODO
+20261118-193246-random-forest-regression-m30-r1 (c0-baseline) and 20261119-000918-random-forest-regression-m30-r1 (final)
+
+For teach, final outperformed the baseline as I pciked it for all 3 comparisons. The legnth ratio for final was about .91 compared to the baselines .63. We only got a p-value of .25 but this is because we only had 3 runs. Final also cost about 4.8x more than the baseline with $2.57 per lesson compared to the baselines $.54.
+
+For the quiz section, I preferred the finals version for all three quizzes, and we got a p-value of .25 again because there were not enouigh to choose from to get a significant p-value. I liked the finals better because of the 5 defintion and applciation questions and the answers did not give each others away. The baseline performed better on the objective checks though as the key agreement for final was .94 but was 1 for c0 baseline. 
+
+I seemed to actually prefer the baseline compared to the final grade responses. The baseline won 26 of the 36 comparisons, giving me a p value of .01. The onjective checks were identical to the final's, so there were no differnces there. I actually thoug the responses were shorter and more straight to the point for the baseline. The final also cost about 3.6x the baseline, so in my opinion this cost difference was not worth it. 
+
+I preferred final for the tutor skill compared to the baseline as I preferred final for 17 out of 18 comparisons. The behavior met metric was lower for final at .44 compared to the baselines .56. I preferred the finals tone and analogies. The cost is pretty much the same for both with 12 cents for final comapred to 11 cents for the baseline.
+
+Final won partly for the test topic. It won for teach, quiz, and tutor, but did not win for grade. The tutor win had a p-value of .001, but the teach and quiz only had 3 comparisons, so we did not have enough samples to get a significant p-value. The objective check only supported the teach skill as it went from .63 to .91. For quiz and tutor the objective checks went the other way. 
+
+There were 3 places that final failed where the baseline didnt. For the readibility of the grading skill my preferences added more words than I liked and the grading skill was too long. The quiz reliability for the c0 baseline had no ambiguous items and a 100% key agreement. The final only had .7 ambiguous items per average and agreement dropped to .83 on one run. Also for the tutor expected behavior final scored .44 where the baseline had .56. 
 
 ### TODO: your second test topic's id
-
 TODO
+
+
