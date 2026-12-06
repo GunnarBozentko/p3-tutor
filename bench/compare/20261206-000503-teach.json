@@ -1,0 +1,168 @@
+{
+  "session": "20261206-000503-teach",
+  "job": "teach",
+  "topic": "agent-architecture",
+  "configs": [
+    "c1-skills",
+    "final"
+  ],
+  "created_at": "2026-12-06T00:05:03Z",
+  "minutes": 60,
+  "quick": false,
+  "teach_only": true,
+  "pairs": [
+    {
+      "pair_id": "001",
+      "run_pair": [
+        "20261115-085909-agent-architecture-m60-r1",
+        "20261119-180542-agent-architecture-m60-r1"
+      ],
+      "item": "teach"
+    },
+    {
+      "pair_id": "002",
+      "run_pair": [
+        "20261115-090249-agent-architecture-m60-r2",
+        "20261119-183812-agent-architecture-m60-r1"
+      ],
+      "item": "teach"
+    }
+  ],
+  "picks": [
+    {
+      "pair_id": "001",
+      "choice": "right",
+      "reason": "worked example and analoies",
+      "could_tell": true,
+      "picked_at": "2026-12-06T00:05:53Z"
+    },
+    {
+      "pair_id": "002",
+      "choice": "right",
+      "reason": "better context and examples and has soccer analogies",
+      "could_tell": true,
+      "picked_at": "2026-12-06T00:35:18Z"
+    }
+  ],
+  "complete": true,
+  "revealed": {
+    "revealed_at": "2026-12-06T00:41:14Z",
+    "wins": {
+      "c1-skills": 0,
+      "final": 2
+    },
+    "ties": 0,
+    "non_tie": 2,
+    "p_value": 0.5,
+    "could_tell": {
+      "yes": 2,
+      "pairs": 2,
+      "share": 1.0
+    },
+    "reasons": {
+      "c1-skills": [],
+      "final": [
+        {
+          "pair_id": "001",
+          "item": "teach",
+          "reason": "worked example and analoies"
+        },
+        {
+          "pair_id": "002",
+          "item": "teach",
+          "reason": "better context and examples and has soccer analogies"
+        }
+      ],
+      "tie": []
+    },
+    "no_reason": 0,
+    "objective": {
+      "c1-skills": {
+        "teach_facts_correct": [
+          1.0,
+          1.0
+        ],
+        "teach_misconceptions": [
+          0,
+          0
+        ],
+        "teach_length_ratio": [
+          0.557,
+          0.51
+        ],
+        "teach_dead_links": [
+          0,
+          0
+        ]
+      },
+      "final": {
+        "teach_facts_correct": [
+          1.0,
+          1.0
+        ],
+        "teach_misconceptions": [
+          0,
+          0
+        ],
+        "teach_length_ratio": [
+          0.783,
+          0.823
+        ],
+        "teach_dead_links": [
+          0,
+          0
+        ]
+      }
+    },
+    "cost": {
+      "c1-skills": {
+        "runs": 2,
+        "scenarios": 2,
+        "tokens": [
+          965024,
+          838240
+        ],
+        "output": [
+          33740,
+          30265
+        ],
+        "minutes": [
+          3.59,
+          3.19
+        ],
+        "subagents": [
+          0,
+          0
+        ],
+        "cost": [
+          0.718108,
+          0.652695
+        ]
+      },
+      "final": {
+        "runs": 2,
+        "scenarios": 2,
+        "tokens": [
+          6338427,
+          4994131
+        ],
+        "output": [
+          182052,
+          155425
+        ],
+        "minutes": [
+          18.16,
+          16.07
+        ],
+        "subagents": [
+          6,
+          7
+        ],
+        "cost": [
+          3.829956,
+          3.34638
+        ]
+      }
+    }
+  }
+}

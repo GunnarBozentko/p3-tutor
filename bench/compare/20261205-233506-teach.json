@@ -1,0 +1,206 @@
+{
+  "session": "20261205-233506-teach",
+  "job": "teach",
+  "topic": "agent-architecture",
+  "configs": [
+    "c0-baseline",
+    "final"
+  ],
+  "created_at": "2026-12-05T23:35:06Z",
+  "minutes": 30,
+  "quick": false,
+  "teach_only": false,
+  "pairs": [
+    {
+      "pair_id": "001",
+      "run_pair": [
+        "20261109-230030-agent-architecture-m30-r1",
+        "20261117-230748-agent-architecture-m30-r1"
+      ],
+      "item": "teach"
+    },
+    {
+      "pair_id": "002",
+      "run_pair": [
+        "20261109-230838-agent-architecture-m30-r2",
+        "20261117-233453-agent-architecture-m30-r2"
+      ],
+      "item": "teach"
+    },
+    {
+      "pair_id": "003",
+      "run_pair": [
+        "20261109-231445-agent-architecture-m30-r3",
+        "20261118-052859-agent-architecture-m30-r1"
+      ],
+      "item": "teach"
+    }
+  ],
+  "picks": [
+    {
+      "pair_id": "001",
+      "choice": "right",
+      "reason": "The examples are prevalent and have worked examples that are explained, and the lesson is longer and goes more into depth.",
+      "could_tell": true,
+      "picked_at": "2026-12-05T23:40:32Z"
+    },
+    {
+      "pair_id": "002",
+      "choice": "right",
+      "reason": "The worked examples are more tied to the low token budget and the analogies are more prevalent",
+      "could_tell": true,
+      "picked_at": "2026-12-05T23:42:57Z"
+    },
+    {
+      "pair_id": "003",
+      "choice": "left",
+      "reason": "There is a prevalent soccer analogy and the length is longer and there is a math proof",
+      "could_tell": true,
+      "picked_at": "2026-12-05T23:44:52Z"
+    }
+  ],
+  "complete": true,
+  "revealed": {
+    "revealed_at": "2026-12-06T00:35:46Z",
+    "wins": {
+      "c0-baseline": 0,
+      "final": 3
+    },
+    "ties": 0,
+    "non_tie": 3,
+    "p_value": 0.25,
+    "could_tell": {
+      "yes": 3,
+      "pairs": 3,
+      "share": 1.0
+    },
+    "reasons": {
+      "c0-baseline": [],
+      "final": [
+        {
+          "pair_id": "001",
+          "item": "teach",
+          "reason": "The examples are prevalent and have worked examples that are explained, and the lesson is longer and goes more into depth."
+        },
+        {
+          "pair_id": "002",
+          "item": "teach",
+          "reason": "The worked examples are more tied to the low token budget and the analogies are more prevalent"
+        },
+        {
+          "pair_id": "003",
+          "item": "teach",
+          "reason": "There is a prevalent soccer analogy and the length is longer and there is a math proof"
+        }
+      ],
+      "tie": []
+    },
+    "no_reason": 0,
+    "objective": {
+      "c0-baseline": {
+        "teach_facts_correct": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "teach_misconceptions": [
+          0,
+          0,
+          0
+        ],
+        "teach_length_ratio": [
+          0.657,
+          0.594,
+          0.626
+        ],
+        "teach_dead_links": [
+          0,
+          0,
+          0
+        ]
+      },
+      "final": {
+        "teach_facts_correct": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "teach_misconceptions": [
+          0,
+          0,
+          0
+        ],
+        "teach_length_ratio": [
+          0.863,
+          0.926,
+          0.93
+        ],
+        "teach_dead_links": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "cost": {
+      "c0-baseline": {
+        "runs": 3,
+        "scenarios": 3,
+        "tokens": [
+          636147,
+          656575,
+          645750
+        ],
+        "output": [
+          25713,
+          21250,
+          28575
+        ],
+        "minutes": [
+          4.37,
+          2.73,
+          3.05
+        ],
+        "subagents": [
+          1,
+          0,
+          1
+        ],
+        "cost": [
+          0.535399,
+          0.497673,
+          0.573357
+        ]
+      },
+      "final": {
+        "runs": 3,
+        "scenarios": 3,
+        "tokens": [
+          3891426,
+          3960372,
+          3624411
+        ],
+        "output": [
+          130144,
+          137845,
+          122656
+        ],
+        "minutes": [
+          12.92,
+          11.42,
+          11.94
+        ],
+        "subagents": [
+          6,
+          8,
+          6
+        ],
+        "cost": [
+          2.565101,
+          2.729659,
+          2.42799
+        ]
+      }
+    }
+  }
+}
