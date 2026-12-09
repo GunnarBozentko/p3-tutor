@@ -130,7 +130,7 @@ Which row of the table in section 4 is it?
 Did the lessons meet their lengths, and what did the cost per minute of lesson do?
 What would you do next, and what would you want a reader to take from this?
 
-TODO: your outcome.
+I looked at the drop in length ratio comparing 10 and 60 minute lessons. c1 skills had a mean lenght of .75 at 10 minutes and .54 for 60 minutes. This is a drop of .21. Final had 1.09 at 10 minutes and .8 at 60 minutes. This is a drop of .29. The c1 skills drop minus the final drop is .21 - .29 = -.08. This means we have the third of row of the table in the analysis section which is that there is no difference between the runs as our difference is less than delta. My hypothesis that as the requested length grows from 10 to 60 minutes, the c1-skills agent will lose more quality on the length-ratio measurement compared to the multiagent was not supported. The lessons all met their length besides the c1-skills for the 60 minute lesson which had a length ratio of .54. The cost per minute fell for both c1 and the final as the lessons got longer. final went from about 230k tokens per minute at 10 minutes to 156k at 30 and 118k at 60. The c1 skills token per estimated minute also fell, from about 196k to 136k to 100k. What I think the user should take away from this is that the final tutor teach skill does not lose length more slowly than the c1 skill lesson. The final teach lessons start closer to the target length than c1 skills though. What I would do in the future would be a personal hand rated qulaity measure as well as the lenght ratio to see how much quality is lost as the lessons get longer. 
 
 ---
 
@@ -138,3 +138,5 @@ TODO: your outcome.
 
 Dated entries only, one per change, each saying what changed and why.
 Leave this section as it is if nothing changed.
+
+The final 60 minute run was not done as the requirements changed from needing 3 to 2 runs. 

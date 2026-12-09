@@ -460,6 +460,10 @@ If you looked at its outputs, what did you see that the numbers do not show?
 
 TODO: your ablation, its prediction, its table and your reading.
 
+The component I am removing is the hint checker since its the component I am least sure of. It fixed the narrowing problems on the quiz probe, but it refused to help when the learner needed it and doubles the cost to run each probe. 
+
+I predict that after removing the hint checker, I expect the probes to go back to the baselines failures where some of the hints gave away the answers. I expect for p06 the student will be able to be given an anology without being denied. I expect the tutro job to also be less expensive by $.07 to $.09 for each probe.
+
 ---
 
 ## 7. The guard
